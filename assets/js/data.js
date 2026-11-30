@@ -289,6 +289,46 @@ BE.artworks = [
     story:
       "This artwork explores the relationship between nature, strength, and transformation through an abstract arrangement of sculptural coal fragments. The deep black coal represents resilience, raw beauty, and individuality, reflecting the strength found in nature’s simplest elements.\n\nThe silver detailing introduces a sense of light, refinement, and sophistication against the dark surface. Each fragment carries a distinctive shape and texture, celebrating the beauty of imperfection and the uniqueness of every form.\n\nTogether, the raw coal and subtle silver accents create a striking balance between nature and elegance, transforming an ordinary material into a timeless artistic expression.\n\n“True elegance lies in the beauty of contrasts.”",
   },
+  {
+    id: "BE-2026-007",
+    name: "Eternal Bond",
+    archiveId: "BE-2026-007",
+    year: 2026,
+    issuedOn: "30/11/2026",
+    certType: "Texture Art",
+    collection: "Original",
+    category: "texture",
+    price: 48900,
+    format: "Original",
+    dimensions: "36 × 24 inches",
+    size: { w: 61, h: 91 },
+    form: "Textured brown and black panels with a flowing ivory cord on an ivory textured ground",
+    medium: "MDF",
+    frame: "Brown Wooden",
+    materials: "Textured brown and black panels with a flowing ivory cord on an ivory textured ground, on MDF. Brown wooden frame.",
+    edition: "Original",
+    editionNote: "",
+    availability: "Available — ships in 2–3 weeks",
+    status: "available",
+    rooms: ["living", "bedroom", "office", "entry"],
+    palette: "Brown, ivory & black",
+    featured: true,
+    images: [
+      IMG + "art/eternal-bond-1",
+      IMG + "art/eternal-bond-2",
+      IMG + "art/eternal-bond-3",
+      IMG + "art/eternal-bond-4",
+    ],
+    // Certificate of Authenticity: 3 small images (edge detail, texture detail, lifestyle)
+    certImages: [
+      IMG + "art/eternal-bond-cert-frame",
+      IMG + "art/eternal-bond-cert-texture",
+      IMG + "art/eternal-bond-cert-lifestyle",
+    ],
+    excerpt: "Some bonds are not held by promises, but by a connection that time cannot fade.",
+    story:
+      "Love is a connection that goes beyond words, distance, and differences. It brings two souls together through countless emotions, shared moments, and unexpected journeys. Like the flowing forms in this artwork, love moves naturally, finding its own way through every twist and turn.\n\nThe rich brown represents warmth, depth, and the strength of a lasting relationship, while ivory reflects tenderness, peace, and understanding. The touch of black symbolizes individuality, reminding us that every bond is made beautiful by the differences we embrace.\n\nTogether, these elements express a timeless connection built on trust, acceptance, and togetherness. Because a true bond is not about being perfect or following the same path, but about staying connected through every season of life.\n\n“Some bonds are not held by promises, but by a connection that time cannot fade.”",
+  },
 ];
 
 /* Rooms used by the "View in Interior" feature.
